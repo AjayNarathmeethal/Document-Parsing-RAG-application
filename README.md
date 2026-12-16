@@ -29,10 +29,10 @@ The application is organized into two pages:
 
 
 ### Knowledge Assistant
-![Knowledge Assistant](screenshots/Chat Screen.png)
+![Knowledge Assistant](screenshots/ChatScreen.png)
 
 ### Admin Console
-![Admin Console](screenshots/Ingestion -Management Console.png)
+![Admin Console](screenshots/Ingestion-ManagementConsole.png)
 
 
 ## Technology Stack
